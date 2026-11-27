@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.csv
+data/*.tmp
+models/**/twins.joblib
+models/**/twins.tmp
+models/**/metrics.json
+.DS_Store
+data/*.rda
+data/*.rds
